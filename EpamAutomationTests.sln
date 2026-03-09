@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpamAutomationTests.Tests", "Tests\EpamAutomationTests.Tests.csproj", "{57F5B142-FE0D-4E90-B723-E34D1AF1F289}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57F5B142-FE0D-4E90-B723-E34D1AF1F289}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57F5B142-FE0D-4E90-B723-E34D1AF1F289}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57F5B142-FE0D-4E90-B723-E34D1AF1F289}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57F5B142-FE0D-4E90-B723-E34D1AF1F289}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9682C74D-88EE-41B4-81AF-50044353345A}
+	EndGlobalSection
+EndGlobal
